@@ -1,0 +1,6 @@
+project: conllu
+target: fuzz-parse
+
+cmds:
+  - cmd: python3 fuzz-parse.py
+    libfuzzer: true
