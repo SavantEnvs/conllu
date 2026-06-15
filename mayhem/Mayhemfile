@@ -1,0 +1,11 @@
+project: savantenvs/conllu
+target: fuzz-parse
+# Canonical two-entry seed directive (docs/seed-corpus.md): the server tar is REQUIRED or the
+# corpus never accumulates (#124), and the local path must be the RELATIVE per-target path.
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-parse/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-parse
+    libfuzzer: true
+    timeout: 30

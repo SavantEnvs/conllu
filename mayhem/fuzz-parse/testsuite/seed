@@ -1,0 +1,6 @@
+# sent_id = 1
+# text = The quick brown fox.
+1	The	the	DET	DT	_	2	det	_	_
+2	fox	fox	NOUN	NN	_	0	root	_	_
+3	.	.	PUNCT	.	_	2	punct	_	_
+
