@@ -1,0 +1,7 @@
+project: savantenvs/conllu
+target: fuzz-parse-buggy-mhh-run-12
+# origin: https://app.mayhem.security/mayhemheroes/conllu/fuzz-parse/12
+cmds:
+  - cmd: /mayhem/fuzz-parse
+    libfuzzer: true
+    timeout: 30
